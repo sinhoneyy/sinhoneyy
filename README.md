@@ -14,7 +14,7 @@
 
 ## About
 
-I am **Rohan** (`sinhoney`), an **LLM & Agentic AI Engineer** building software at **Voxura**. I spend most of my time creating developer tools, agent skill ecosystems, and web products.
+I am **Rohan** (`sinhoney`), an **LLM & Agentic AI Engineer** building software. I spend most of my time creating developer tools, agent skill ecosystems, and web products.
 
 My public projects focus on turning messy engineering workflows into clear, deterministic tools — maintaining [master-skills](https://github.com/sinhoneyy/master-skills), building [issue2dev](https://github.com/sinhoneyy/issue2dev), and running [voxani.live](https://voxani.live).
 
