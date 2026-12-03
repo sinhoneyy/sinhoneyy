@@ -12,9 +12,7 @@
 
 </div>
 
-## About
-
-## About Me
+## About me
 
 Hey, I'm **Rohan** (`sinhoney`), an **LLM & Agentic AI Engineer** interested in AI agents, RAG, local AI, open-source development, and cloud infrastructure.
 
