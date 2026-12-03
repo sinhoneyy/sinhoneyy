@@ -16,6 +16,15 @@ def _tech_glyph(kind: str, p: WinterPalette) -> str:
             f'<rect x="12" y="15" width="12" height="10" rx="4" fill="none" stroke="{c2}" stroke-width="1.8"/>'
             f'<circle cx="9" cy="7.5" r="1.4" fill="{c3}"/><circle cx="19" cy="20.5" r="1.4" fill="{c3}"/>'
         ),
+        "rust": (
+            f'<circle cx="14" cy="14" r="8.5" fill="none" stroke="{c1}" stroke-width="1.8" stroke-dasharray="3.2 2.2"/>'
+            f'<circle cx="14" cy="14" r="5" fill="none" stroke="{c2}" stroke-width="1.5"/>'
+            f'<text x="14" y="17.5" text-anchor="middle" font-family="{MONO_FONT}" font-size="9.5" font-weight="700" fill="{c3}">R</text>'
+        ),
+        "fastapi": (
+            f'<circle cx="14" cy="14" r="9.5" fill="none" stroke="{c2}" stroke-width="1.8"/>'
+            f'<polygon points="15.5,7.5 10,15 14,15 12.5,20.5 18,13 14,13" fill="{c3}"/>'
+        ),
         "typescript": (
             f'<rect x="3" y="3" width="22" height="22" rx="4" fill="none" stroke="{c1}" stroke-width="1.8"/>'
             f'<text x="14" y="18.5" text-anchor="middle" font-family="{MONO_FONT}" font-size="11.5" font-weight="700" fill="{c3}">TS</text>'
@@ -83,26 +92,28 @@ def _tech_glyph(kind: str, p: WinterPalette) -> str:
 
 
 def build_tech_constellation_svg(mode: str) -> str:
-    """Borderless 1200x290 animated constellation of verified technologies (no cards, large text)."""
+    """Borderless 1200x348 animated constellation of verified technologies (clean spacing, zero halo overlap)."""
     p = get_palette(mode)
-    W, H = 1200, 290
+    W, H = 1200, 348
 
     rows = [
-        ("Languages", 62, [
+        ("Languages", 66, [
             ("python", "Python"),
             ("typescript", "TypeScript"),
             ("javascript", "JavaScript"),
+            ("rust", "Rust"),
             ("shell", "Shell"),
             ("web", "HTML & CSS"),
         ]),
-        ("Runtime & Libraries", 152, [
+        ("Runtime & Frameworks", 180, [
             ("node", "Node.js"),
+            ("fastapi", "FastAPI"),
             ("octokit", "Octokit"),
             ("zod", "Zod"),
             ("vitest", "Vitest"),
             ("tsup", "tsup"),
         ]),
-        ("Tooling & Platforms", 242, [
+        ("Tooling & Platforms", 292, [
             ("pnpm", "pnpm"),
             ("actions", "GitHub Actions"),
             ("mcp", "MCP & Agent Skills"),
@@ -112,49 +123,68 @@ def build_tech_constellation_svg(mode: str) -> str:
 
     nodes_svg = []
     threads_svg = []
+    # Subtle ambient starlight dots in background
+    star_coords = [(260, 26), (520, 118), (880, 126), (1140, 22), (410, 232), (990, 248), (1105, 312)]
+    stars_bg = "".join(
+        f'  <circle cx="{sx}" cy="{sy}" r="1.6" fill="{p.frost}" opacity="0.45" class="t-star"/>\n'
+        for sx, sy in star_coords
+    )
+
     for r_idx, (cat_label, cy, items) in enumerate(rows):
-        # Category title on the left (22px readable weight, zero uppercase microtext)
         nodes_svg.append(
-            f'  <text x="20" y="{cy + 6}" font-family="{DISPLAY_FONT}" font-size="22" font-weight="600" fill="{p.frost}">{xml_text(cat_label)}</text>'
+            f'  <text x="20" y="{cy}" font-family="{DISPLAY_FONT}" font-size="21" font-weight="600" fill="{p.frost}">{xml_text(cat_label)}</text>'
         )
-        start_x = 300
-        step_x = 182
+        start_x = 315
+        step_x = 160 if len(items) == 6 else 215
         pts = []
         for c_idx, (icon_key, name) in enumerate(items):
             nx = start_x + c_idx * step_x
-            pts.append((nx, cy))
-            delay = ((r_idx * 5 + c_idx) * 0.45) % 4.0
+            # Center of icon is at (nx, cy - 10); halo radius is 22 -> bottom at cy + 12; label sits cleanly at cy + 36
+            icon_top_y = cy - 24
+            pts.append((nx, cy - 10))
+            delay = ((r_idx * 6 + c_idx) * 0.42) % 4.2
             nodes_svg.append(
-                f'  <g transform="translate({nx - 14}, {cy - 22})">\n'
-                f'    <circle cx="14" cy="14" r="21" fill="none" stroke="{p.aurora_cyan}" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -{delay:.2f}s"/>\n'
+                f'  <g transform="translate({nx - 14}, {icon_top_y})">\n'
+                f'    <circle cx="14" cy="14" r="22" fill="{p.polar if mode == "dark" else p.navy}" fill-opacity="0.35" stroke="{p.aurora_cyan}" stroke-width="1" stroke-opacity="0.38" class="t-halo" style="animation-delay: -{delay:.2f}s"/>\n'
                 f'    {_tech_glyph(icon_key, p)}\n'
-                f'    <text x="14" y="45" text-anchor="middle" font-family="{DISPLAY_FONT}" font-size="18" font-weight="500" fill="{p.snow}">{xml_text(name)}</text>\n'
+                f'    <text x="14" y="54" text-anchor="middle" font-family="{DISPLAY_FONT}" font-size="16.5" font-weight="500" fill="{p.snow}">{xml_text(name)}</text>\n'
                 f'  </g>'
             )
-        # Constellation thread linking row nodes
-        path_d = " M ".join(f"{x},{y - 8}" for x, y in pts)
+        # Smooth curved constellation arc linking row nodes
+        curve_parts = [f"M {pts[0][0]},{pts[0][1]}"]
+        for i in range(1, len(pts)):
+            x0, y0 = pts[i - 1]
+            x1, y1 = pts[i]
+            mx = (x0 + x1) / 2
+            arc_y = y0 + (-10 if i % 2 == 1 else 10)
+            curve_parts.append(f"Q {mx:.1f},{arc_y:.1f} {x1},{y1}")
         threads_svg.append(
-            f'  <path d="M {path_d}" fill="none" stroke="{p.frost}" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.32" class="t-thread"/>'
+            f'  <path d="{" ".join(curve_parts)}" fill="none" stroke="{p.frost}" stroke-width="1.15" stroke-dasharray="4 6" opacity="0.30" class="t-thread"/>'
         )
 
     defs = ""
     styles = """    @keyframes haloBreathe {
-      0%, 100% { opacity: 0.16; transform: scale(0.96); }
-      50% { opacity: 0.65; transform: scale(1.06); }
+      0%, 100% { opacity: 0.28; transform: scale(0.96); }
+      50% { opacity: 0.78; transform: scale(1.05); }
     }
     @keyframes threadFlow {
       from { stroke-dashoffset: 0; }
       to { stroke-dashoffset: -40; }
     }
-    .t-halo { animation: haloBreathe 5.5s ease-in-out infinite; transform-origin: 14px 14px; }
-    .t-thread { animation: threadFlow 7s linear infinite; }"""
+    @keyframes starPulse {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.75; }
+    }
+    .t-halo { animation: haloBreathe 5.8s ease-in-out infinite; transform-origin: 14px 14px; }
+    .t-thread { animation: threadFlow 8s linear infinite; }
+    .t-star { animation: starPulse 6.5s ease-in-out infinite; }"""
 
-    body = "\n".join(threads_svg) + "\n" + "\n".join(nodes_svg)
+    body = stars_bg + "\n".join(threads_svg) + "\n" + "\n".join(nodes_svg)
     return svg_wrap(
         W,
         H,
-        "Verified Technology Constellation",
-        "Animated constellation of verified languages, libraries, and tooling used in sinhoneyy's repositories.",
+        "Technology Constellation",
+        "Animated constellation of languages, frameworks, and tooling: Python, TypeScript, JavaScript, Rust, Shell, HTML and CSS, Node.js, FastAPI, Octokit, Zod, Vitest, tsup, pnpm, GitHub Actions, MCP, and Vercel.",
         styles,
         defs,
         body,
@@ -361,7 +391,7 @@ def build_social_links_svg(mode: str, profile: dict[str, Any]) -> str:
 
     items = [
         (220, f"github.com/{login}", p.snow, "gh"),
-        (600, "voxani.live", p.aurora_cyan, "web"),
+        (600, "sinhoney55@gmail.com", p.aurora_cyan, "mail"),
         (980, "@sinhoney_", p.frost, "ig"),
     ]
 
@@ -370,8 +400,11 @@ def build_social_links_svg(mode: str, profile: dict[str, Any]) -> str:
         delay = idx * 1.4
         if kind == "gh":
             icon = f'<circle cx="{cx}" cy="34" r="9" fill="none" stroke="{col}" stroke-width="2"/><circle cx="{cx}" cy="34" r="3" fill="{p.aurora_green}"/>'
-        elif kind == "web":
-            icon = f'<circle cx="{cx}" cy="34" r="9" fill="none" stroke="{col}" stroke-width="2"/><ellipse cx="{cx}" cy="34" rx="4" ry="9" fill="none" stroke="{col}" stroke-width="1.3"/><line x1="{cx - 9}" y1="34" x2="{cx + 9}" y2="34" stroke="{col}" stroke-width="1.3"/>'
+        elif kind == "mail":
+            icon = (
+                f'<rect x="{cx - 9.5}" y="26.5" width="19" height="15" rx="3" fill="none" stroke="{col}" stroke-width="1.9"/>'
+                f'<polyline points="{cx - 9},{27.5} {cx},{35} {cx + 9},{27.5}" fill="none" stroke="{col}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
+            )
         else:
             icon = f'<rect x="{cx - 8.5}" y="25.5" width="17" height="17" rx="5" fill="none" stroke="{col}" stroke-width="2"/><circle cx="{cx}" cy="34" r="3.8" fill="none" stroke="{col}" stroke-width="1.8"/><circle cx="{cx + 5}" cy="29" r="1.2" fill="{p.aurora_cyan}"/>'
 
@@ -395,7 +428,7 @@ def build_social_links_svg(mode: str, profile: dict[str, Any]) -> str:
         W,
         H,
         "Public Links",
-        f"Public links for {login}: GitHub, voxani.live, and Instagram.",
+        f"Public links for {login}: GitHub, email sinhoney55@gmail.com, and Instagram.",
         styles,
         "",
         body,

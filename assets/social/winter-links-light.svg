@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-labelledby="svg-title svg-desc">
   <title id="svg-title">Public Links</title>
-  <desc id="svg-desc">Public links for sinhoneyy: GitHub, voxani.live, and Instagram.</desc>
+  <desc id="svg-desc">Public links for sinhoneyy: GitHub, email sinhoney55@gmail.com, and Instagram.</desc>
   <defs>
 
   </defs>
@@ -23,8 +23,8 @@
   <circle cx="220" cy="34" r="9" fill="none" stroke="#0B192C" stroke-width="2"/><circle cx="220" cy="34" r="3" fill="#167A5A"/>
   <text x="220" y="80" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#0B192C">github.com/sinhoneyy</text>
   <circle cx="600" cy="34" r="20" fill="none" stroke="#1C5B8C" stroke-width="1.1" opacity="0.35" class="sig-ring" style="animation-delay: -1.4s"/>
-  <circle cx="600" cy="34" r="9" fill="none" stroke="#0E7478" stroke-width="2"/><ellipse cx="600" cy="34" rx="4" ry="9" fill="none" stroke="#0E7478" stroke-width="1.3"/><line x1="591" y1="34" x2="609" y2="34" stroke="#0E7478" stroke-width="1.3"/>
-  <text x="600" y="80" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#0E7478">voxani.live</text>
+  <rect x="590.5" y="26.5" width="19" height="15" rx="3" fill="none" stroke="#0E7478" stroke-width="1.9"/><polyline points="591,27.5 600,35 609,27.5" fill="none" stroke="#0E7478" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="80" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#0E7478">sinhoney55@gmail.com</text>
   <circle cx="980" cy="34" r="20" fill="none" stroke="#1C5B8C" stroke-width="1.1" opacity="0.35" class="sig-ring" style="animation-delay: -2.8s"/>
   <rect x="971.5" y="25.5" width="17" height="17" rx="5" fill="none" stroke="#1C5B8C" stroke-width="2"/><circle cx="980" cy="34" r="3.8" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><circle cx="985" cy="29" r="1.2" fill="#0E7478"/>
   <text x="980" y="80" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#1C5B8C">@sinhoney_</text>

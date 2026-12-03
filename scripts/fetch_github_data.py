@@ -370,9 +370,19 @@ def main() -> int:
         print(f"Using cached GitHub data from {args.output} (fetched {cached.get('fetched_at')})")
         return 0
 
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    token = os.environ.get("PROFILE_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    has_private_token = bool(os.environ.get("PROFILE_TOKEN"))
+    existing_cache = load_cache(args.output)
     try:
         data = fetch_github_profile(args.username, token=token)
+        # Preserve private-inclusive contribution snapshot unless a dedicated PROFILE_TOKEN is used
+        if (
+            not has_private_token
+            and existing_cache
+            and existing_cache.get("contributions", {}).get("includes_private")
+            and existing_cache["contributions"].get("total_last_year", 0) > data["contributions"].get("total_last_year", 0)
+        ):
+            data["contributions"] = existing_cache["contributions"]
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
         print(

@@ -575,9 +575,9 @@ try {
   if (ONLY.has("hero")) {
     await renderGif({
       name: "hero",
-      frames: 22,
-      fps: 10,
-      maxColors: 96,
+      frames: 26,
+      fps: 8,
+      maxColors: 88,
       outGif: path.join(ROOT, "assets", "hero", "winter-hero.gif"),
       staticPng: path.join(ROOT, "assets", "hero", "winter-hero-static.png"),
       renderExprFn: (p, needPng) => `window.renderHeroFrame(${p}, ${needPng})`,
@@ -586,9 +586,9 @@ try {
   if (ONLY.has("ascii")) {
     await renderGif({
       name: "ascii",
-      frames: 18,
-      fps: 10,
-      maxColors: 44,
+      frames: 19,
+      fps: 8,
+      maxColors: 38,
       outGif: path.join(ROOT, "assets", "ascii", "aurora-cabin-winter.gif"),
       renderExprFn: (p) => `window.renderAsciiCabinFrame(${p})`,
     });
@@ -597,7 +597,7 @@ try {
     await renderGif({
       name: "divider",
       frames: 24,
-      fps: 12,
+      fps: 8,
       maxColors: 32,
       outGif: path.join(ROOT, "assets", "dividers", "aurora-stars-divider.gif"),
       renderExprFn: (p) => `window.renderStarsDividerFrame(${p})`,
@@ -607,9 +607,9 @@ try {
     const profJson = JSON.stringify(profileCache);
     await renderGif({
       name: "contributions",
-      frames: 24,
-      fps: 10,
-      maxColors: 64,
+      frames: 28,
+      fps: 8,
+      maxColors: 60,
       outGif: path.join(ROOT, "assets", "contributions", "winter-fox-contributions.gif"),
       renderExprFn: (p) => `window.renderFoxContribFrame(${p}, ${profJson})`,
     });
@@ -617,9 +617,9 @@ try {
   if (ONLY.has("footer")) {
     await renderGif({
       name: "footer",
-      frames: 24,
-      fps: 10,
-      maxColors: 48,
+      frames: 26,
+      fps: 8,
+      maxColors: 44,
       outGif: path.join(ROOT, "assets", "footer", "winter-footer.gif"),
       renderExprFn: (p) => `window.renderFooterFrame(${p})`,
     });

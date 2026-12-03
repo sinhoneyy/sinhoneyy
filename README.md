@@ -39,14 +39,14 @@ My public projects focus on turning messy engineering workflows into clear, dete
 
 ## Technologies
 
-Verified languages, libraries, and tooling across public repositories: **Python**, **TypeScript**, **JavaScript**, **Shell**, **HTML & CSS**, **Node.js**, **Octokit**, **Zod**, **Vitest**, **tsup**, **pnpm**, **GitHub Actions**, **MCP & Agent Skills**, and **Vercel**.
+Languages, frameworks, and tooling: **Python**, **TypeScript**, **JavaScript**, **Rust**, **Shell**, **HTML & CSS**, **Node.js**, **FastAPI**, **Octokit**, **Zod**, **Vitest**, **tsup**, **pnpm**, **GitHub Actions**, **MCP & Agent Skills**, and **Vercel**.
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/technologies/tech-constellation-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/technologies/tech-constellation-light.svg" />
-  <img src="assets/technologies/tech-constellation-dark.svg" alt="Animated technology constellation: Python, TypeScript, JavaScript, Shell, HTML and CSS, Node.js, Octokit, Zod, Vitest, tsup, pnpm, GitHub Actions, MCP, and Vercel" width="100%" />
+  <img src="assets/technologies/tech-constellation-dark.svg" alt="Animated technology constellation: Python, TypeScript, JavaScript, Rust, Shell, HTML and CSS, Node.js, FastAPI, Octokit, Zod, Vitest, tsup, pnpm, GitHub Actions, MCP, and Vercel" width="100%" />
 </picture>
 
 <br />
@@ -101,12 +101,12 @@ Verified languages, libraries, and tooling across public repositories: **Python*
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats/winter-stats-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/stats/winter-stats-light.svg" />
-  <img src="assets/stats/winter-stats-dark.svg" alt="Public GitHub activity: 4 public repositories, 27 stars received, 83 contributions in the past year, and language byte distribution" width="100%" />
+  <img src="assets/stats/winter-stats-dark.svg" alt="GitHub activity: 4 public repositories, 27 stars received, 1,472 contributions in the past year, and language byte distribution" width="100%" />
 </picture>
 
 <br />
 
-<img src="assets/contributions/winter-fox-contributions.gif" alt="Animated Winter Fox trotting through falling snow above sinhoneyy's real 53-week GitHub contribution calendar showing 83 contributions across 15 active days" width="100%" />
+<img src="assets/contributions/winter-fox-contributions.gif" alt="Animated Winter Fox trotting through falling snow above sinhoney's 53-week GitHub contribution calendar showing 1,472 contributions across 125 active days" width="100%" />
 
 </div>
 
@@ -131,10 +131,10 @@ Verified languages, libraries, and tooling across public repositories: **Python*
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/social/winter-links-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/social/winter-links-light.svg" />
-  <img src="assets/social/winter-links-dark.svg" alt="Public links for sinhoneyy: GitHub, voxani.live, and Instagram" width="100%" />
+  <img src="assets/social/winter-links-dark.svg" alt="Connect with sinhoney: GitHub, sinhoney55@gmail.com, and Instagram" width="100%" />
 </picture>
 
-[GitHub](https://github.com/sinhoneyy) · [voxani.live](https://voxani.live) · [Instagram](https://www.instagram.com/sinhoney_)
+[GitHub](https://github.com/sinhoneyy) · [Email](mailto:sinhoney55@gmail.com) · [Instagram](https://www.instagram.com/sinhoney_)
 
 <br />
 

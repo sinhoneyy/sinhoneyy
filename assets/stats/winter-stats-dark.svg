@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="svg-title svg-desc">
   <title id="svg-title">GitHub Activity &amp; Language Composition</title>
-  <desc id="svg-desc">Verified GitHub stats: 4 public repositories, 27 stars, 83 contributions.</desc>
+  <desc id="svg-desc">Verified GitHub stats: 4 public repositories, 27 stars, 1472 contributions.</desc>
   <defs>
     <clipPath id="st-bar-clip-dark">
       <rect x="36" y="174" width="1128" height="16" rx="8"/>
@@ -29,7 +29,7 @@
   <text x="150" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Public Repositories</text>
   <text x="445" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#87C5EB">27</text>
   <text x="445" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Stars Received</text>
-  <text x="745" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#78DFDE">83</text>
+  <text x="745" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#78DFDE">1472</text>
   <text x="745" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Contributions (1Y)</text>
   <text x="1045" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#92E4B4">24</text>
   <text x="1045" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Peak Day (2026-06-27)</text>
