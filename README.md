@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero/winter-hero.gif" alt="Midnight Winter animated landscape with northern lights, snow-covered mountains, pine forest, glowing cabin, and falling snow for sinhoneyy" width="100%" />
+<img src="assets/hero/winter-hero.gif" alt="Midnight Winter animated landscape with northern lights, snow-covered mountains, pine forest, glowing cabin, and falling snow for sinhoney" width="100%" />
 
 <br />
 
@@ -14,7 +14,7 @@
 
 ## About
 
-I am **Rohan** (`sinhoneyy`), building software at **Voxura**. I spend most of my time creating developer tools, agent skill ecosystems, and web products.
+I am **Rohan** (`sinhoney`), building software at **Voxura**. I spend most of my time creating developer tools, agent skill ecosystems, and web products.
 
 My public projects focus on turning messy engineering workflows into clear, deterministic tools — maintaining [master-skills](https://github.com/sinhoneyy/master-skills), building [issue2dev](https://github.com/sinhoneyy/issue2dev), and running [voxani.live](https://voxani.live).
 

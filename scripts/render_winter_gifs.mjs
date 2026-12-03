@@ -266,7 +266,7 @@ window.renderHeroFrame = async (phase, includePng = false) => {
   if (s2 < 1) tg.addColorStop(s2, "#87C5EB");
   tg.addColorStop(1, "#CBE8FA");
   ctx.fillStyle = tg;
-  ctx.fillText("sinhoneyy", tx, ty);
+  ctx.fillText("sinhoney", tx, ty);
 
   // Clean readable subtitle (23px, zero microtext)
   ctx.font = "400 22px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif";
