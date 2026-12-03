@@ -14,9 +14,15 @@
 
 ## About
 
-I am **Rohan** (`sinhoney`), an **LLM & Agentic AI Engineer** building software. I spend most of my time creating developer tools, agent skill ecosystems, and web products.
+## About Me
 
-My public projects focus on turning messy engineering workflows into clear, deterministic tools — maintaining [master-skills](https://github.com/sinhoneyy/master-skills), building [issue2dev](https://github.com/sinhoneyy/issue2dev), and running [voxani.live](https://voxani.live).
+Hey, I'm **Rohan** (`sinhoney`), an **LLM & Agentic AI Engineer** interested in AI agents, RAG, local AI, open-source development, and cloud infrastructure.
+
+I enjoy building software, experimenting with new technologies, and making existing systems better. My projects include [master-skills](https://github.com/sinhoneyy/master-skills), [issue2dev](https://github.com/sinhoneyy/issue2dev), and [Voxani](https://voxani.live/).
+
+I'm also working on **ContextForge**, an upcoming open-source RAG platform focused on intelligent retrieval, local LLM inference, GPU acceleration, and reliable, context-aware AI systems.
+
+Outside of coding, I'm an introvert who enjoys anime, manga, gaming, music, and quiet nights with coffee. Always curious, building, experimenting, and learning something new.
 
 <div align="center">
 
