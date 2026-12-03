@@ -271,7 +271,7 @@ window.renderHeroFrame = async (phase, includePng = false) => {
   // Clean readable subtitle (23px, zero microtext)
   ctx.font = "400 22px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif";
   ctx.fillStyle = "#CBE8FA";
-  ctx.fillText("Rohan  ·  software & developer tools", tx + 4, ty + 42);
+  ctx.fillText("Rohan  ·  LLM & Agentic AI Engineer", tx + 4, ty + 42);
   ctx.restore();
 
   // Multi-layer swaying snowfall (drawn cleanly, softer opacity over the title zone)
