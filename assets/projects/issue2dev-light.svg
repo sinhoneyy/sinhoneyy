@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">issue2dev — Animated Repository Intelligence Flow</title>
+  <desc id="svg-desc">issue2dev: Repository-aware implementation planning with 5 stars and 2 forks.</desc>
+  <defs>
+
+  </defs>
+  <style>
+    @keyframes packetFlow {
+      from { stroke-dashoffset: 238; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes stagePulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    .i2d-pulse { animation: packetFlow 3.4s linear infinite; }
+    .i2d-n1 { animation: stagePulse 4.5s ease-in-out infinite; transform-origin: 48px 110px; }
+    .i2d-n2 { animation: stagePulse 4.5s ease-in-out -1.5s infinite; transform-origin: 256px 110px; }
+    .i2d-n3 { animation: stagePulse 4.5s ease-in-out -3.0s infinite; transform-origin: 468px 110px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+  </style>
+  <path d="M 48,110 C 125,45 185,45 256,110 C 325,175 395,175 468,110" fill="none" stroke="#1C5B8C" stroke-width="1.6" opacity="0.45"/>
+  <path d="M 48,110 C 125,45 185,45 256,110 C 325,175 395,175 468,110" fill="none" stroke="#0E7478" stroke-width="2.4" stroke-dasharray="18 220" stroke-linecap="round" class="i2d-pulse"/>
+  <circle cx="48" cy="110" r="14" fill="none" stroke="#1C5B8C" stroke-width="2" class="i2d-n1"/>
+  <circle cx="48" cy="110" r="5" fill="#0B192C"/>
+  <text x="48" y="150" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#294866">Issue</text>
+  <circle cx="256" cy="110" r="18" fill="none" stroke="#0E7478" stroke-width="2.2" class="i2d-n2"/>
+  <circle cx="256" cy="110" r="6" fill="#167A5A"/>
+  <text x="256" y="74" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0E7478">Repo Analysis</text>
+  <circle cx="468" cy="110" r="14" fill="none" stroke="#535096" stroke-width="2" class="i2d-n3"/>
+  <circle cx="468" cy="110" r="5" fill="#0B192C"/>
+  <text x="468" y="150" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#294866">PRD &amp; Plan</text>
+  <text x="520" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#0B192C">issue2dev</text>
+  <text x="520" y="112" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="21" fill="#294866">Turns GitHub issues into repository-aware plans &amp; PRDs.</text>
+  <line x1="520" y1="142" x2="1176" y2="142" stroke="#1C5B8C" stroke-width="1.2" opacity="0.35"/>
+  <text x="520" y="176" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="19" fill="#0E7478">TypeScript  ·  ★ 5  ·  2 forks  ·  Apache-2.0</text>
+</svg>

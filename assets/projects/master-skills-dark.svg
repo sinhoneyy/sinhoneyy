@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">master-skills — Animated Skill Constellation</title>
+  <desc id="svg-desc">master-skills: Unified AI-agent skill catalog with 19 stars and 7 forks.</desc>
+  <defs>
+
+  </defs>
+  <style>
+    @keyframes orbitTurn {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spokeFlow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -36; }
+    }
+    @keyframes corePulse {
+      0%, 100% { opacity: 0.72; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+    @keyframes satGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .ms-orbit { animation: orbitTurn 34s linear infinite; transform-origin: 940px 110px; }
+    .ms-spoke { animation: spokeFlow 4.5s linear infinite; }
+    .ms-core { animation: corePulse 4.2s ease-in-out infinite; transform-origin: 940px 110px; }
+    .ms-node-0 { animation: satGlow 4.1s ease-in-out infinite; }
+    .ms-node-1 { animation: satGlow 5.3s ease-in-out -1.4s infinite; }
+    .ms-node-2 { animation: satGlow 6.7s ease-in-out -2.8s infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+  </style>
+  <circle cx="940" cy="110" r="82" fill="none" stroke="#87C5EB" stroke-width="1" stroke-dasharray="3 6" opacity="0.35" class="ms-orbit"/>
+  <circle cx="940" cy="110" r="48" fill="none" stroke="#78DFDE" stroke-width="1.1" opacity="0.45"/>
+  <line x1="940" y1="110" x2="832" y2="54" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/><line x1="940" y1="110" x2="924" y2="34" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/><line x1="940" y1="110" x2="1026" y2="48" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/><line x1="940" y1="110" x2="1080" y2="108" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/><line x1="940" y1="110" x2="1038" y2="174" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/><line x1="940" y1="110" x2="944" y2="190" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/><line x1="940" y1="110" x2="846" y2="168" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/><line x1="940" y1="110" x2="802" y2="112" stroke="#87C5EB" stroke-width="1.3" stroke-dasharray="4 5" opacity="0.55" class="ms-spoke"/>
+  <circle cx="832" cy="54" r="5" fill="#CBE8FA" class="ms-node-0"/><circle cx="924" cy="34" r="5" fill="#78DFDE" class="ms-node-1"/><circle cx="1026" cy="48" r="5" fill="#B1AFDF" class="ms-node-2"/><circle cx="1080" cy="108" r="5" fill="#CBE8FA" class="ms-node-0"/><circle cx="1038" cy="174" r="5" fill="#78DFDE" class="ms-node-1"/><circle cx="944" cy="190" r="5" fill="#B1AFDF" class="ms-node-2"/><circle cx="846" cy="168" r="5" fill="#CBE8FA" class="ms-node-0"/><circle cx="802" cy="112" r="5" fill="#78DFDE" class="ms-node-1"/>
+  <circle cx="940" cy="110" r="11" fill="#92E4B4" class="ms-core"/>
+  <circle cx="940" cy="110" r="20" fill="none" stroke="#92E4B4" stroke-width="1.5" opacity="0.55" class="ms-core"/>
+  <text x="24" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#F1F8FF">master-skills</text>
+  <text x="24" y="112" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="22" fill="#CBE8FA">Unified AI-agent skill catalog — 2,658+ skills across 15 domains.</text>
+  <line x1="24" y1="142" x2="660" y2="142" stroke="#87C5EB" stroke-width="1.2" opacity="0.35"/>
+  <text x="24" y="176" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="19" fill="#92E4B4">Python  ·  ★ 19  ·  7 forks  ·  MIT</text>
+</svg>

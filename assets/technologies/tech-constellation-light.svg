@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Verified Technology Constellation</title>
+  <desc id="svg-desc">Animated constellation of verified languages, libraries, and tooling used in sinhoneyy&apos;s repositories.</desc>
+  <defs>
+
+  </defs>
+  <style>
+    @keyframes haloBreathe {
+      0%, 100% { opacity: 0.16; transform: scale(0.96); }
+      50% { opacity: 0.65; transform: scale(1.06); }
+    }
+    @keyframes threadFlow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -40; }
+    }
+    .t-halo { animation: haloBreathe 5.5s ease-in-out infinite; transform-origin: 14px 14px; }
+    .t-thread { animation: threadFlow 7s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+  </style>
+  <path d="M 300,54 M 482,54 M 664,54 M 846,54 M 1028,54" fill="none" stroke="#1C5B8C" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.32" class="t-thread"/>
+  <path d="M 300,144 M 482,144 M 664,144 M 846,144 M 1028,144" fill="none" stroke="#1C5B8C" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.32" class="t-thread"/>
+  <path d="M 300,234 M 482,234 M 664,234 M 846,234" fill="none" stroke="#1C5B8C" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.32" class="t-thread"/>
+  <text x="20" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1C5B8C">Languages</text>
+  <g transform="translate(286, 40)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -0.00s"/>
+    <rect x="4" y="3" width="12" height="10" rx="4" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><rect x="12" y="15" width="12" height="10" rx="4" fill="none" stroke="#0E7478" stroke-width="1.8"/><circle cx="9" cy="7.5" r="1.4" fill="#0B192C"/><circle cx="19" cy="20.5" r="1.4" fill="#0B192C"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">Python</text>
+  </g>
+  <g transform="translate(468, 40)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -0.45s"/>
+    <rect x="3" y="3" width="22" height="22" rx="4" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><text x="14" y="18.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#0B192C">TS</text>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">TypeScript</text>
+  </g>
+  <g transform="translate(650, 40)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -0.90s"/>
+    <rect x="3" y="3" width="22" height="22" rx="4" fill="none" stroke="#0E7478" stroke-width="1.8"/><text x="14" y="18.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#0B192C">JS</text>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">JavaScript</text>
+  </g>
+  <g transform="translate(832, 40)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -1.35s"/>
+    <rect x="2.5" y="4.5" width="23" height="19" rx="3.5" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><polyline points="7.5,11 12,14.5 7.5,18" fill="none" stroke="#0E7478" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="14.5" y1="18" x2="20" y2="18" stroke="#0B192C" stroke-width="2" stroke-linecap="round"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">Shell</text>
+  </g>
+  <g transform="translate(1014, 40)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -1.80s"/>
+    <polyline points="9,9 3.5,14 9,19" fill="none" stroke="#1C5B8C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="19,9 24.5,14 19,19" fill="none" stroke="#1C5B8C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="16" y1="7" x2="12" y2="21" stroke="#0E7478" stroke-width="1.9" stroke-linecap="round"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">HTML &amp; CSS</text>
+  </g>
+  <text x="20" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1C5B8C">Runtime &amp; Libraries</text>
+  <g transform="translate(286, 130)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -2.25s"/>
+    <polygon points="14,2.5 24,8.2 24,19.8 14,25.5 4,19.8 4,8.2" fill="none" stroke="#0E7478" stroke-width="1.8"/><circle cx="14" cy="14" r="3.4" fill="#1C5B8C"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">Node.js</text>
+  </g>
+  <g transform="translate(468, 130)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -2.70s"/>
+    <circle cx="14" cy="7.5" r="3.2" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><circle cx="7.5" cy="20.5" r="3.2" fill="none" stroke="#0E7478" stroke-width="1.8"/><circle cx="20.5" cy="20.5" r="3.2" fill="none" stroke="#0B192C" stroke-width="1.8"/><line x1="12.4" y1="10.4" x2="9.1" y2="17.6" stroke="#46607A" stroke-width="1.5"/><line x1="15.6" y1="10.4" x2="18.9" y2="17.6" stroke="#46607A" stroke-width="1.5"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">Octokit</text>
+  </g>
+  <g transform="translate(650, 130)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -3.15s"/>
+    <polygon points="14,3 25,14 14,25 3,14" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><polyline points="10,10.5 18,10.5 10,17.5 18,17.5" fill="none" stroke="#0E7478" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">Zod</text>
+  </g>
+  <g transform="translate(832, 130)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -3.60s"/>
+    <polygon points="14,24 4.5,6.5 23.5,6.5" fill="none" stroke="#0E7478" stroke-width="1.8" stroke-linejoin="round"/><polyline points="10.5,11.5 14,18 18.5,10" fill="none" stroke="#0B192C" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">Vitest</text>
+  </g>
+  <g transform="translate(1014, 130)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -0.05s"/>
+    <rect x="4" y="5" width="20" height="18" rx="3" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><line x1="4" y1="11.5" x2="24" y2="11.5" stroke="#1C5B8C" stroke-width="1.5"/><line x1="14" y1="11.5" x2="14" y2="23" stroke="#0E7478" stroke-width="1.8"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">tsup</text>
+  </g>
+  <text x="20" y="248" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1C5B8C">Tooling &amp; Platforms</text>
+  <g transform="translate(286, 220)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -0.50s"/>
+    <rect x="4.5" y="4.5" width="8" height="8" rx="1.5" fill="none" stroke="#1C5B8C" stroke-width="1.7"/><rect x="15.5" y="4.5" width="8" height="8" rx="1.5" fill="none" stroke="#0E7478" stroke-width="1.7"/><rect x="15.5" y="15.5" width="8" height="8" rx="1.5" fill="none" stroke="#0B192C" stroke-width="1.7"/><rect x="4.5" y="15.5" width="8" height="8" rx="1.5" fill="none" stroke="#46607A" stroke-width="1.7"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">pnpm</text>
+  </g>
+  <g transform="translate(468, 220)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -0.95s"/>
+    <circle cx="14" cy="14" r="10" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><polygon points="11.5,9.2 19.5,14 11.5,18.8" fill="#0E7478"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">GitHub Actions</text>
+  </g>
+  <g transform="translate(650, 220)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -1.40s"/>
+    <circle cx="7.5" cy="14" r="3" fill="none" stroke="#0E7478" stroke-width="1.8"/><circle cx="20.5" cy="7.5" r="3" fill="none" stroke="#1C5B8C" stroke-width="1.8"/><circle cx="20.5" cy="20.5" r="3" fill="none" stroke="#0B192C" stroke-width="1.8"/><line x1="10.2" y1="12.6" x2="17.8" y2="8.9" stroke="#1C5B8C" stroke-width="1.6"/><line x1="10.2" y1="15.4" x2="17.8" y2="19.1" stroke="#0E7478" stroke-width="1.6"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">MCP &amp; Agent Skills</text>
+  </g>
+  <g transform="translate(832, 220)">
+    <circle cx="14" cy="14" r="21" fill="none" stroke="#0E7478" stroke-width="1" opacity="0.28" class="t-halo" style="animation-delay: -1.85s"/>
+    <polygon points="14,4.5 24.5,22.5 3.5,22.5" fill="none" stroke="#0B192C" stroke-width="1.9" stroke-linejoin="round"/>
+    <text x="14" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#0B192C">Vercel</text>
+  </g>
+</svg>
