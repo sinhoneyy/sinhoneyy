@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="svg-title svg-desc">
   <title id="svg-title">GitHub Activity &amp; Language Composition</title>
-  <desc id="svg-desc">Verified GitHub stats: 4 public repositories, 27 stars, 1472 contributions.</desc>
+  <desc id="svg-desc">Verified GitHub stats: 5 public repositories, 27 stars, 1476 contributions.</desc>
   <defs>
     <clipPath id="st-bar-clip-dark">
       <rect x="36" y="174" width="1128" height="16" rx="8"/>
@@ -25,43 +25,43 @@
   }
 }
   </style>
-  <text x="150" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#F1F8FF">4</text>
+  <text x="150" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#F1F8FF">5</text>
   <text x="150" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Public Repositories</text>
   <text x="445" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#87C5EB">27</text>
   <text x="445" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Stars Received</text>
-  <text x="745" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#78DFDE">1472</text>
+  <text x="745" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#78DFDE">1476</text>
   <text x="745" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Contributions (1Y)</text>
-  <text x="1045" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#92E4B4">24</text>
-  <text x="1045" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Peak Day (2026-06-27)</text>
+  <text x="1045" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" style="font-variant-numeric: tabular-nums" fill="#92E4B4">107</text>
+  <text x="1045" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="18" fill="#8BA3BA">Peak Day (2026-08-11)</text>
   <line x1="36" y1="144" x2="1164" y2="144" stroke="#87C5EB" stroke-width="1" opacity="0.24"/>
   <rect x="36" y="174" width="1128" height="16" rx="8" fill="#16293E"/>
   <g clip-path="url(#st-bar-clip-dark)">
-    <rect x="36.0" y="174" width="994.4" height="16" fill="#87C5EB"/><rect x="1030.4" y="174" width="79.5" height="16" fill="#78DFDE"/><rect x="1110.0" y="174" width="29.2" height="16" fill="#B1AFDF"/><rect x="1139.2" y="174" width="14.0" height="16" fill="#92E4B4"/><rect x="1153.2" y="174" width="10.8" height="16" fill="#87C5EB"/>
+    <rect x="36.0" y="174" width="990.7" height="16" fill="#87C5EB"/><rect x="1026.7" y="174" width="83.6" height="16" fill="#78DFDE"/><rect x="1110.3" y="174" width="29.1" height="16" fill="#B1AFDF"/><rect x="1139.4" y="174" width="13.9" height="16" fill="#92E4B4"/><rect x="1153.3" y="174" width="10.7" height="16" fill="#87C5EB"/>
     <rect x="0" y="174" width="220" height="16" fill="url(#st-shimmer-dark)" class="st-gleam"/>
   </g>
   <g transform="translate(36, 220)">
     <circle cx="7" cy="7" r="6" fill="#87C5EB"/>
     <text x="22" y="13" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#F1F8FF">Python</text>
-    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">88.16%</text>
+    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">87.83%</text>
   </g>
   <g transform="translate(268, 220)">
     <circle cx="7" cy="7" r="6" fill="#78DFDE"/>
     <text x="22" y="13" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#F1F8FF">JavaScript</text>
-    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">7.05%</text>
+    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">7.41%</text>
   </g>
   <g transform="translate(500, 220)">
     <circle cx="7" cy="7" r="6" fill="#B1AFDF"/>
     <text x="22" y="13" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#F1F8FF">Shell</text>
-    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">2.59%</text>
+    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">2.58%</text>
   </g>
   <g transform="translate(732, 220)">
     <circle cx="7" cy="7" r="6" fill="#92E4B4"/>
     <text x="22" y="13" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#F1F8FF">TypeScript</text>
-    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">1.24%</text>
+    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">1.23%</text>
   </g>
   <g transform="translate(964, 220)">
     <circle cx="7" cy="7" r="6" fill="#87C5EB"/>
     <text x="22" y="13" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#F1F8FF">Other</text>
-    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">0.96%</text>
+    <text x="22" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="16" style="font-variant-numeric: tabular-nums" fill="#8BA3BA">0.95%</text>
   </g>
 </svg>
