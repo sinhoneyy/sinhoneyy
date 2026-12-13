@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T18:07:59Z",
+  "fetched_at": "2026-12-13T17:36:26Z",
   "user": {
     "login": "sinhoneyy",
     "name": "Rohan",
@@ -130,7 +130,7 @@
       "license": null,
       "created_at": "2026-12-03T07:20:57Z",
       "updated_at": "2026-12-03T07:23:35Z",
-      "pushed_at": "2026-12-11T19:30:15Z"
+      "pushed_at": "2026-12-12T18:08:11Z"
     },
     {
       "name": "master-skills",
@@ -272,41 +272,6 @@
   "contributions": {
     "total_last_year": 1511,
     "days": [
-      {
-        "date": "2025-12-07",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-08",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-09",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-10",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-11",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-12",
-        "level": 1,
-        "count": 2
-      },
-      {
-        "date": "2025-12-13",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2025-12-14",
         "level": 0,
@@ -2126,12 +2091,17 @@
         "date": "2026-12-12",
         "level": 1,
         "count": 6
+      },
+      {
+        "date": "2026-12-13",
+        "level": 0,
+        "count": 0
       }
     ],
     "source": "github_graphql",
     "metrics": {
-      "active_days": 130,
-      "total_days": 371,
+      "active_days": 129,
+      "total_days": 365,
       "longest_streak": 11,
       "current_streak": 3,
       "peak_day": {
