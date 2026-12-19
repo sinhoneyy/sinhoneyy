@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:45:55Z",
+  "fetched_at": "2026-12-19T09:10:29Z",
   "user": {
     "login": "sinhoneyy",
     "name": "Rohan",
@@ -8,7 +8,7 @@
     "location": "",
     "blog": "",
     "html_url": "https://github.com/sinhoneyy",
-    "public_repos": 5,
+    "public_repos": 6,
     "original_public_repos": 3,
     "followers": 5,
     "following": 3,
@@ -26,7 +26,7 @@
     "total_stars_public_repos": 27,
     "total_stars_original_repos": 24,
     "total_forks_original_repos": 9,
-    "public_repos": 5,
+    "public_repos": 6,
     "original_public_repos": 3
   },
   "language_distribution_original_repos": [
@@ -111,6 +111,37 @@
   ],
   "repos": [
     {
+      "name": "ARTEX",
+      "full_name": "sinhoneyy/ARTEX",
+      "html_url": "https://github.com/sinhoneyy/ARTEX",
+      "homepage": "",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "fork": true,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "primary_language": null,
+      "languages_bytes": {
+        "Go": 14083493,
+        "TypeScript": 2897588,
+        "Python": 413227,
+        "JavaScript": 323645,
+        "Shell": 182716,
+        "PLpgSQL": 113040,
+        "CSS": 21876,
+        "Dockerfile": 21828,
+        "HTML": 19107,
+        "Go Template": 12556,
+        "Batchfile": 1211
+      },
+      "topics": [],
+      "license": "AGPL-3.0",
+      "created_at": "2026-12-17T10:59:16Z",
+      "updated_at": "2026-12-17T10:59:17Z",
+      "pushed_at": "2026-12-17T04:30:35Z"
+    },
+    {
       "name": "sinhoneyy",
       "full_name": "sinhoneyy/sinhoneyy",
       "html_url": "https://github.com/sinhoneyy/sinhoneyy",
@@ -130,7 +161,7 @@
       "license": null,
       "created_at": "2026-12-03T07:20:57Z",
       "updated_at": "2026-12-03T07:23:35Z",
-      "pushed_at": "2026-12-16T14:20:47Z"
+      "pushed_at": "2026-12-17T09:46:13Z"
     },
     {
       "name": "master-skills",
@@ -184,7 +215,7 @@
       "license": "NOASSERTION",
       "created_at": "2026-06-12T10:23:37Z",
       "updated_at": "2026-11-28T05:03:18Z",
-      "pushed_at": "2026-12-11T12:44:03Z"
+      "pushed_at": "2026-12-18T12:43:47Z"
     },
     {
       "name": "awesome-ai-plugins",
@@ -270,7 +301,7 @@
     }
   ],
   "contributions": {
-    "total_last_year": 1572,
+    "total_last_year": 1576,
     "days": [
       {
         "date": "2025-12-14",
@@ -2115,15 +2146,25 @@
       {
         "date": "2026-12-17",
         "level": 1,
-        "count": 24
+        "count": 25
+      },
+      {
+        "date": "2026-12-18",
+        "level": 1,
+        "count": 3
+      },
+      {
+        "date": "2026-12-19",
+        "level": 0,
+        "count": 0
       }
     ],
     "source": "github_graphql",
     "metrics": {
-      "active_days": 133,
-      "total_days": 369,
+      "active_days": 134,
+      "total_days": 371,
       "longest_streak": 11,
-      "current_streak": 1,
+      "current_streak": 2,
       "peak_day": {
         "date": "2026-08-11",
         "level": 4,
