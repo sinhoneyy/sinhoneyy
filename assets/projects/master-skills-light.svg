@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="svg-title svg-desc">
   <title id="svg-title">master-skills — Animated Skill Constellation</title>
-  <desc id="svg-desc">master-skills: Unified AI-agent skill catalog with 19 stars and 8 forks.</desc>
+  <desc id="svg-desc">master-skills: Unified AI-agent skill catalog with 19 stars and 9 forks.</desc>
   <defs>
 
   </defs>
@@ -44,5 +44,5 @@
   <text x="24" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#0B192C">master-skills</text>
   <text x="24" y="112" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="22" fill="#294866">Unified AI-agent skill catalog — 2,658+ skills across 15 domains.</text>
   <line x1="24" y1="142" x2="660" y2="142" stroke="#1C5B8C" stroke-width="1.2" opacity="0.35"/>
-  <text x="24" y="176" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="19" fill="#167A5A">Python  ·  ★ 19  ·  8 forks  ·  MIT</text>
+  <text x="24" y="176" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="19" fill="#167A5A">Python  ·  ★ 19  ·  9 forks  ·  MIT</text>
 </svg>
